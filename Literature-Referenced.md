@@ -1,4 +1,3 @@
-# Literature Referenced   
 Here is a round-up of literature cited within this material, as well as publications I have found helpful!   
 
        
